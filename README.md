@@ -1,0 +1,2 @@
+# Profit-or-Loss
+Write a program to find profit or loss percentage given cost price and selling price.
